@@ -83,7 +83,7 @@ Current work is focused on:
 - developing INTEVIA v1.0 through bounded, governed implementation slices;
 - maintaining the constitutional, governance, and evidence corpus alongside the runtime;
 - developing HPCC — Human–AI Team Practitioner Certification Curriculum;
-- refining the Human–AI Triad operating model;
+- refining the Human–AI Team operating model;
 - making implementation and assurance evidence inspectable;
 - reconciling public documentation with the repository’s evolving technical surface;
 - preparing evidence-bounded pathways for future cohorts, reviewers, collaborators, and funders.
